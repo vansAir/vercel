@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>zzZ - config.rs</title>
+<style>
+  body {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: Consolas, 'Courier New', monospace;
+    padding: 3rem;
+    line-height: 1.6;
+    font-size: 1.2rem;
+  }
+  .comment { color: #6a9955; }
+  .keyword { color: #569cd6; }
+  .string { color: #ce9178; }
+  .entity { color: #4ec9b0; }
+  .property { color: #9cdcfe; }
+  .line-num {
+    color: #858585;
+    display: inline-block;
+    width: 40px;
+    user-select: none;
+    text-align: right;
+    margin-right: 15px;
+    border-right: 1px solid #404040;
+    padding-right: 10px;
+  }
+</style>
+</head>
+<body>
+  <div><span class="line-num">1</span><span class="comment">// Initialize core identity</span></div>
+  <div><span class="line-num">2</span><span class="keyword">struct</span> <span class="entity">Hacker</span> {</div>
+  <div><span class="line-num">3</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="property">id</span>: String,</div>
+  <div><span class="line-num">4</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="property">status</span>: String,</div>
+  <div><span class="line-num">5</span>}</div>
+  <div><span class="line-num">6</span></div>
+  <div><span class="line-num">7</span><span class="keyword">fn</span> <span class="entity">main</span>() {</div>
+  <div><span class="line-num">8</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">let</span> profile = <span class="entity">Hacker</span> {</div>
+  <div><span class="line-num">9</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="property">id</span>: String::from(<span class="string">"zzZ"</span>),</div>
+  <div><span class="line-num">10</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="property">status</span>: String::from(<span class="string">"Online"</span>),</div>
+  <div><span class="line-num">11</span>&nbsp;&nbsp;&nbsp;&nbsp;};</div>
+  <div><span class="line-num">12</span></div>
+  <div><span class="line-num">13</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">/* "If you don't believe me or don't get it, </span></div>
+  <div><span class="line-num">14</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="comment">    I don't have time to try to convince you, sorry." - Satoshi Nakamoto */</span></div>
+  <div><span class="line-num">15</span>}</div>
+</body>
+</html>
